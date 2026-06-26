@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F4F7F6</color>
+    <color name="row_even">#FFFFFF</color>
+    <color name="row_odd">#EAF4F1</color>
+    <color name="text_primary">#20322D</color>
+    <color name="text_secondary">#526A62</color>
+    <color name="brand_green">#3DDC84</color>
+    <color name="brand_dark">#073042</color>
+    <color name="donut">#C77DFF</color>
+    <color name="eclair">#7F5539</color>
+    <color name="froyo">#80B918</color>
+    <color name="gingerbread">#BC6C25</color>
+    <color name="honeycomb">#219EBC</color>
+    <color name="ice_cream">#90E0EF</color>
+    <color name="jelly_bean">#F72585</color>
+    <color name="kitkat">#D00000</color>
+    <color name="lollipop">#FFBE0B</color>
+    <color name="marshmallow">#ADB5BD</color>
+    <color name="nougat">#8338EC</color>
+    <color name="oreo">#2B2D42</color>
+</resources>

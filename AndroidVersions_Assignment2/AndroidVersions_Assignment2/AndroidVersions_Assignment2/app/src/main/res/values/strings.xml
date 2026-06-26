@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidVersions</string>
+    <string name="sort_alphabetically">Sort Alphabetically</string>
+    <string name="show_original_order">Show Original Order</string>
+    <string name="android_version_logo">Android version logo</string>
+</resources>
